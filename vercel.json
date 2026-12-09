@@ -1,0 +1,5 @@
+{
+  "buildCommand": "/Users/saedhabeb/development/flutter/bin/flutter build web",
+  "outputDirectory": "build/web",
+  "installCommand": "true"
+}
